@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Infiniti FX35 S50 Edition",
-  "short_name": "FX35 S50",
+  "name": "INFINITI OWNER",
+  "short_name": "Infiniti Owner",
   "lang": "ru",
   "start_url": "./",
   "scope": "./",
@@ -10,15 +10,11 @@
   "theme_color": "#090a0b",
   "icons": [
     {
-      "src": "brand.jpg",
-      "sizes": "180x180",
-      "type": "image/jpeg"
-    },
-    {
-      "src": "brand.svg",
+      "src": "owner-brand.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     }
-  ]
+  ],
+  "description": "Независимый гараж для владельцев всех моделей Infiniti"
 }
